@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Datasets (large image folders)
+product-10k/
+cleaned_data/
+
+# Heavy Model Checkpoints (>100MB)
+*.pth
+*.pt
+*.onnx
+*.h5
+*.ckpt
+*.bin
+
+# OS & IDE temporary files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
